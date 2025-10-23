@@ -15,7 +15,7 @@
 
 ###
 
-<p align="left">I am a BSc Information and Knowledge Systems student that focuses on user-centric front-end development and seamless integration with back-end systems. My technical journey has been driven by a passion for intuitive design and web-based application architecture.<br><br>I have practical experience in many frameworks that allow me to craft polished, functional user interfaces that remain robust under dynamic, real-world conditions. My backend experience includes building and connecting APIs, and working with databases, especially in applications that demand real-time data interaction.<br><br>One of my other passions is highjump, where i've placed at nationals multile times. I also enjoy playing video games such as Marvel Rivals and COD.</p>
+<p align="left">I am a BSc Information and Knowledge Systems student that focuses on user-centric front-end development and seamless integration with back-end systems. My technical journey has been driven by a passion for intuitive design and web-based application architecture.<br><br>I have practical experience in many frameworks that allow me to craft polished, functional user interfaces that remain robust under dynamic, real-world conditions. My backend experience includes building and connecting APIs, and working with databases, especially in applications that demand real-time data interaction.<br><br>One of my other passions is highjump, where i've placed at nationals multiple times. I also enjoy playing video games such as Marvel Rivals and COD.</p>
 
 ###
 
